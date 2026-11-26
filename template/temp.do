@@ -55,7 +55,7 @@
 	pause           on
 	set seed        87235
 	set sortseed    87235
-	version         11
+	version         14
 	set maxvar      32767	
 	
 **# Setup working directory
